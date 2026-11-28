@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1795854147,
+  "updated_at": 1795897887,
   "anime": {
     "slug_id": "solo-leveling",
     "title": "Solo Leveling",
@@ -1127,6 +1127,6 @@
       "1": "/banners/solo-leveling-season-1.webp",
       "2": "/banners/solo-leveling-season-2.webp"
     },
-    "updated_at": "2026-11-28T08:21:47Z"
+    "updated_at": "2026-11-28T20:30:32Z"
   }
 }
