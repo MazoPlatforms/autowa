@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1796182023,
+  "updated_at": 1796285313,
   "anime": {
     "slug_id": "naruto",
     "title": "Naruto",
@@ -6346,6 +6346,6 @@
       "10": "/banners/naruto-season-10.webp",
       "11": "/banners/naruto-season-11.webp"
     },
-    "updated_at": "2026-12-02T03:26:35Z"
+    "updated_at": "2026-12-03T08:08:14Z"
   }
 }
