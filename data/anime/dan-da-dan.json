@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797599871,
+  "updated_at": 1797632582,
   "anime": {
     "slug_id": "dan-da-dan",
     "title": "Dan Da Dan",
@@ -716,6 +716,6 @@
     "year": 2024,
     "studio": "Science SARU",
     "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Da_Dan%3A_First_Encounter",
-    "updated_at": "2026-12-18T13:16:41Z"
+    "updated_at": "2026-12-18T22:22:21Z"
   }
 }
