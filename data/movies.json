@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-22T19:48:09.225222+00:00",
+  "updated_at": "2026-12-18T22:07:58.354883+00:00",
   "movies": [
     {
       "id": "telegram-126",
@@ -3799,7 +3799,7 @@
         }
       },
       "imdb_id": "tt42262473",
-      "poster": "https://m.media-amazon.com/images/M/MV5BOTc1NmUxZDMtNTYzOS00ZmYwLTlmZjgtZDg2NjIyYTU0ZWVkXkEyXkFqcGc@._V1_.jpg",
+      "poster": "https://m.media-amazon.com/images/M/MV5BODFmMjFlNTktYzVjZS00NWJjLWFiNWQtM2FlNDRlNmI3YWUxXkEyXkFqcGc@._V1_.jpg",
       "genre": [
         "Comedy",
         "Drama"
