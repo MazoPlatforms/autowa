@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1797684178,
+  "updated_at": 1797716378,
   "anime": {
     "slug_id": "jujutsu-kaisen",
     "title": "Jujutsu Kaisen",
@@ -3112,6 +3112,6 @@
       "2": "/banners/jujutsu-kaisen-season-2.webp",
       "3": "/banners/jujutsu-kaisen-season-3.webp"
     },
-    "updated_at": "2026-12-19T12:42:26Z"
+    "updated_at": "2026-12-19T21:38:41Z"
   }
 }
