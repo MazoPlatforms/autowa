@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1798094384,
+  "updated_at": 1798139535,
   "anime": [
     {
       "slug_id": "naruto",
@@ -6347,7 +6347,7 @@
         "10": "/banners/naruto-season-10.webp",
         "11": "/banners/naruto-season-11.webp"
       },
-      "updated_at": "2026-12-24T06:39:14Z"
+      "updated_at": "2026-12-24T19:11:51Z"
     },
     {
       "slug_id": "naruto-shippuden",
@@ -17963,7 +17963,7 @@
       "status": "Finished",
       "episodes_total": 500,
       "studio": "Studio Pierrot",
-      "updated_at": "2026-12-24T06:39:44Z"
+      "updated_at": "2026-12-24T19:12:15Z"
     },
     {
       "slug_id": "attack-on-titan",
@@ -23698,7 +23698,7 @@
         "3": "/banners/attack-on-titan-season-3.webp",
         "4": "/banners/attack-on-titan-season-4.webp"
       },
-      "updated_at": "2026-12-24T06:39:00Z"
+      "updated_at": "2026-12-24T19:11:40Z"
     },
     {
       "slug_id": "dan-da-dan",
@@ -24415,7 +24415,7 @@
       "year": 2024,
       "studio": "Science SARU",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Dan_Da_Dan%3A_First_Encounter",
-      "updated_at": "2026-12-24T06:38:41Z"
+      "updated_at": "2026-12-24T19:11:23Z"
     },
     {
       "slug_id": "jujutsu-kaisen",
@@ -27528,7 +27528,7 @@
         "2": "/banners/jujutsu-kaisen-season-2.webp",
         "3": "/banners/jujutsu-kaisen-season-3.webp"
       },
-      "updated_at": "2026-12-24T06:38:54Z"
+      "updated_at": "2026-12-24T19:11:35Z"
     },
     {
       "slug_id": "solo-leveling",
@@ -28656,7 +28656,7 @@
         "1": "/banners/solo-leveling-season-1.webp",
         "2": "/banners/solo-leveling-season-2.webp"
       },
-      "updated_at": "2026-12-24T06:38:43Z"
+      "updated_at": "2026-12-24T19:11:25Z"
     }
   ]
 }
