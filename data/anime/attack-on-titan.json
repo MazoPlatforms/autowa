@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1798352741,
+  "updated_at": 1798379638,
   "anime": {
     "slug_id": "attack-on-titan",
     "title": "Attack On Titan",
@@ -5734,6 +5734,6 @@
       "3": "/banners/attack-on-titan-season-3.webp",
       "4": "/banners/attack-on-titan-season-4.webp"
     },
-    "updated_at": "2026-12-27T06:25:11Z"
+    "updated_at": "2026-12-27T13:53:23Z"
   }
 }
