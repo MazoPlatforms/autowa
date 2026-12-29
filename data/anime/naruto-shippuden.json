@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": 1798529886,
+  "updated_at": 1798575899,
   "anime": {
     "slug_id": "naruto-shippuden",
     "title": "Naruto Shippuden",
@@ -11615,6 +11615,6 @@
     "status": "Finished",
     "episodes_total": 500,
     "studio": "Studio Pierrot",
-    "updated_at": "2026-12-29T07:38:06Z"
+    "updated_at": "2026-12-29T20:24:59Z"
   }
 }
